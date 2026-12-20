@@ -1,0 +1,16 @@
+# Large presentation file (69.71 MB, embedded 3D .glb models)
+Payment Card's Problems.pptx
+
+# Editor / IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
